@@ -40,6 +40,13 @@ export const projects: Project[] = [
     site: { label: "Website", href: "https://keyledger.riptides.io/" },
   },
   {
+    name: "tract-go",
+    description:
+      "Go bindings for Sonos' tract: run ONNX and NNEF models in-process from prebuilt static libraries, with no shared library to ship and no Rust toolchain to build.",
+    language: "Go",
+    isNew: true,
+  },
+  {
     name: "libsigv4",
     description: "A highly portable AWS SigV4 implementation in C.",
     language: "C",
