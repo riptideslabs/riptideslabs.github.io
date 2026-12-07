@@ -81,5 +81,6 @@ export const projects: Project[] = [
       "A demo of Riptides' hybrid post-quantum key exchange across three Linux machines, shown on the wire.",
     language: "Shell",
     isNew: true,
+    site: { label: "Docs", href: "https://docs.riptides.io/concepts/kernel-module/#quantum-safety" },
   },
 ];
